@@ -6,7 +6,9 @@ Building gradio:
 	python generate_jsons/generate.py
 	cd ../../
 	./build_pypi.sh
+
 OR
+
 	python3 -m build
 
 Glob for matching build artifacts:
